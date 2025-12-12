@@ -2,8 +2,6 @@ import AsyncStorage from "@react-native-async-storage/async-storage";
 
 const KEY = "HORAS";
 
-
-
 export const saveHours = async (item) => {
   try {
     const data = await AsyncStorage.getItem(KEY);

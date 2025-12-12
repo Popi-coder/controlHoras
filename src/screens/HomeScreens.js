@@ -110,7 +110,7 @@ export default function HomeScreen() {
         />
       </View>
 
-      {/* 📆 Modal para cambiar período */}
+     
       <Modal visible={mostrarModal} animationType="slide" transparent>
         <View style={styles.modalOverlay}>
           <View
@@ -123,7 +123,7 @@ export default function HomeScreen() {
               Cambiar período de cobro
             </Text>
 
-            {/* Fecha inicio */}
+          
             <TouchableOpacity onPress={() => setMostrarInicioPicker(true)}>
               <Text style={[styles.fechaTexto, { color: isDark ? "#fff" : "#000" }]}>
                 Fecha inicio: {fechaInicio.toLocaleDateString()}
@@ -141,7 +141,7 @@ export default function HomeScreen() {
               />
             )}
 
-            {/* Fecha fin */}
+            
             <TouchableOpacity onPress={() => setMostrarFinPicker(true)}>
               <Text style={[styles.fechaTexto, { color: isDark ? "#fff" : "#000" }]}>
                 Fecha fin: {fechaFin.toLocaleDateString()}
